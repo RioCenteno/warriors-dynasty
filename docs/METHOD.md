@@ -35,6 +35,26 @@ games that were right. It was removed.
 - Raw on/off doesn't separate a player from his teammates.
 - A few non-Warriors games have a stretch with four known players on one side. Leave those out of any lineup model.
 
+## Ridge regression
+
+- **Model.** Points per 100 possessions in each stint, explained by five attackers, five defenders and home court,
+  weighted by possessions. Every player in the league is included, regular season and playoffs together.
+- **Reading an effect.** Points per 100 possessions compared with an average player, holding the other nine players
+  fixed. The +/- is one standard deviation.
+- **Penalty.** Chosen from a fixed list by predicting held-out games (10 folds): `results/ridge_penalty.csv`.
+- **Dropped.** The few league-wide stretches with an incomplete lineup, and stretches with no possession.
+- **Stars are understated.** The penalty pulls everyone toward average. In simulations a true +9 comes back as about +7.
+
+What the stress tests show (`results/stress_*.csv`):
+
+| Test | Result |
+|---|---|
+| Simulated seasons where Thompson equals Curry | A gap as big as the real one shows up in 4% of runs for 2014-16, none of 200 for 2016-19, 1% for 2021-22 |
+| Half or double penalty, no garbage time, regular season only | Curry leads Thompson and Thompson is lowest of the four in every version |
+| Bonus for a pair beyond its two players | Curry + Green is the largest in the pooled fit (3.8 ± 1.9); Curry + Thompson is 2.6 ± 1.9 |
+
+Curry against Green in 2014-16 is not settled: Green is ahead in the main fit and Curry in the regular-season one.
+
 ## Tables in `data/warriors.duckdb`
 
 | Table | One row per |

@@ -29,7 +29,7 @@ The live pages were not opened: Basketball-Reference blocks automated access, an
 ## Code
 
 All pipeline code was written for this project by Claude. Built with Python 3.13.18, duckdb 2.0.1, pandas 3.0.5,
-numpy 2.5.3, pyarrow 27.0.0, pytest 9.1.1.
+numpy 2.5.3, pyarrow 27.0.0, scipy 1.18.1, pytest 9.1.1.
 
 ## Considered, not used
 

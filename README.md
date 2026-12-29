@@ -12,7 +12,7 @@ Draymond Green, Kevin Durant and the supporting cast each contributed. Inspired 
 | Check against published on/off numbers | Done: [docs/VALIDATION.md](docs/VALIDATION.md) |
 | Raw on/off table, core four | Done: [results/onoff_core.csv](results/onoff_core.csv) |
 | 1. What wins in the NBA, all 30 teams | To do |
-| 2. Player combinations and ridge regression on lineups | To do |
+| 2. Player combinations and ridge regression on lineups | Done: `results/combos.csv`, `results/ridge_players.csv` |
 | 3. Teammates' shots with Curry or Klay on the floor | To do |
 
 ## Run it
@@ -26,6 +26,9 @@ python -m warriors.download   # 214 MB from GitHub, checked against data/manifes
 python -m warriors.build      # data/warriors.duckdb
 python -m warriors.check      # stops with an error if a hard check fails
 python -m warriors.onoff      # results/onoff_core.csv
+python -m warriors.combos     # every on/off combination of the core four
+python -m warriors.ridge      # ridge regression on every NBA lineup, about a minute
+python -m warriors.stress     # tries to break the ridge results, about a minute
 pytest
 ```
 

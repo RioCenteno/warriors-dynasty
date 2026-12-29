@@ -7,7 +7,7 @@ name = "warriors"
 version = "0.1.0"
 description = "What made the 2015-2022 Golden State Warriors dominant"
 requires-python = ">=3.12"
-dependencies = ["duckdb", "pandas", "numpy", "pyarrow"]
+dependencies = ["duckdb", "pandas", "numpy", "pyarrow", "scipy"]
 
 [project.optional-dependencies]
 dev = ["pytest"]
