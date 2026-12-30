@@ -1,0 +1,24 @@
+season,player,metric,published,source,url
+2014,Stephen Curry,team_efg_on,56.3,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2015
+2014,Stephen Curry,team_efg_off,49.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2015
+2015,Stephen Curry,team_efg_on,58.9,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2016
+2015,Stephen Curry,team_efg_off,50.4,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2016
+2016,Stephen Curry,team_efg_on,58.6,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2017
+2016,Stephen Curry,team_efg_off,51.4,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2017
+2017,Stephen Curry,team_efg_on,61.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2018
+2017,Stephen Curry,team_efg_off,53.9,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2018
+2021,Stephen Curry,team_efg_on,56.8,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2022
+2021,Stephen Curry,team_efg_off,53.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2022
+2017,Kevin Durant,team_efg_on,58.6,Basketball-Reference,https://www.basketball-reference.com/players/d/duranke01/on-off/2018
+2017,Kevin Durant,team_efg_off,54.4,Basketball-Reference,https://www.basketball-reference.com/players/d/duranke01/on-off/2018
+2016,Klay Thompson,team_efg_on,57.8,Basketball-Reference,https://www.basketball-reference.com/teams/GSW/2017/on-off/
+2014,Klay Thompson,fg_pct,46.3,StatMuse,https://www.statmuse.com/nba/ask/klay-best-ortg-in-a-season
+2014,Klay Thompson,three_pct,43.9,StatMuse,https://www.statmuse.com/nba/ask/klay-best-ortg-in-a-season
+2014,Stephen Curry,fg_pct,48.7,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2014,Stephen Curry,three_pct,44.3,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2015,Stephen Curry,fg_pct,50.4,StatMuse,https://www.statmuse.com/nba/ask/steph-curry-career-plus-minus
+2015,Stephen Curry,three_pct,45.4,StatMuse,https://www.statmuse.com/nba/ask/steph-curry-career-plus-minus
+2016,Stephen Curry,fg_pct,46.8,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2016,Stephen Curry,three_pct,41.1,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2016,Kevin Durant,fg_pct,53.7,StatMuse,https://www.statmuse.com/nba/ask/kevin-durant-on-off-ratings
+2016,Kevin Durant,three_pct,37.5,StatMuse,https://www.statmuse.com/nba/ask/kevin-durant-on-off-ratings

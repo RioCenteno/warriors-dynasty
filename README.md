@@ -13,7 +13,8 @@ Draymond Green, Kevin Durant and the supporting cast each contributed. Inspired 
 | Raw on/off table, core four | Done: [results/onoff_core.csv](results/onoff_core.csv) |
 | 1. What wins in the NBA, all 30 teams | To do |
 | 2. Player combinations and ridge regression on lineups | Done: `results/combos.csv`, `results/ridge_players.csv` |
-| 3. Teammates' shots with Curry or Klay on the floor | To do |
+| 3. Teammates' shots with and without each star | Done: `results/shots_matched.csv` |
+| 4. Where each star's points come from and leak | Done: `results/ledger.csv` |
 
 ## Run it
 
@@ -29,6 +30,8 @@ python -m warriors.onoff      # results/onoff_core.csv
 python -m warriors.combos     # every on/off combination of the core four
 python -m warriors.ridge      # ridge regression on every NBA lineup, about a minute
 python -m warriors.stress     # tries to break the ridge results, about a minute
+python -m warriors.shots      # teammates' shots with and without each star, about two minutes
+python -m warriors.ledger     # splits each star's points into shooting, volume, free throws, defense
 pytest
 ```
 

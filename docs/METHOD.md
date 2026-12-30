@@ -55,6 +55,28 @@ What the stress tests show (`results/stress_*.csv`):
 
 Curry against Green in 2014-16 is not settled: Green is ahead in the main fit and Curry in the regular-season one.
 
+## Why there is a model, and why there is a simulation
+
+- **Everything we conclude comes from real games.** The simulation never feeds a finding.
+- **The model** exists because published on/off numbers can't separate teammates. Thompson spent about three quarters of
+  his 2014-16 minutes next to Curry, so his public on/off number is partly Curry's.
+- **The simulation** tests the model, the way you test a scale with a known weight. In real life nobody knows a
+  player's true value, so there's no answer key. In a made-up season there is, so we can see whether the model finds it.
+
+## Matched shot comparison and ledger
+
+- Both use counts of real shots and possessions, with no regression and no simulation.
+- Shots are compared with and without a star only for the same shooter, season, stage and on/off status of the other
+  three stars. The ledger does the same for whole possessions.
+- **eFG%** counts a three as 1.5 twos. **Quality** is what the rest of the league shoots from the same spots that
+  season. **Making** is the difference.
+- The ledger uses `points = 2 x eFG% x shots + free throws made`, so its parts add up exactly to the total.
+- The +/- is a standard error from resampling whole real games.
+- "Without" means whoever Golden State played instead, which was often a good defender, not an average NBA player.
+- Shot quality here is location only. How close the defender was isn't in this data.
+- Role players and opponents still differ somewhat between the two sides.
+- Team eFG% on/off and season shooting lines match published figures: `results/shots_check.csv`.
+
 ## Tables in `data/warriors.duckdb`
 
 | Table | One row per |

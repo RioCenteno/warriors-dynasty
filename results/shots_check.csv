@@ -1,0 +1,24 @@
+season,player,metric,published,ours,gap,source,url
+2014-15,Stephen Curry,team_efg_on,56.3,56.3,-0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2015
+2014-15,Stephen Curry,team_efg_off,49.0,49.0,0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2015
+2015-16,Stephen Curry,team_efg_on,58.9,58.8,-0.1,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2016
+2015-16,Stephen Curry,team_efg_off,50.4,50.4,0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2016
+2016-17,Stephen Curry,team_efg_on,58.6,58.5,-0.1,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2017
+2016-17,Stephen Curry,team_efg_off,51.4,51.4,-0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2017
+2017-18,Stephen Curry,team_efg_on,61.0,61.0,0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2018
+2017-18,Stephen Curry,team_efg_off,53.9,53.9,-0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2018
+2021-22,Stephen Curry,team_efg_on,56.8,56.8,0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2022
+2021-22,Stephen Curry,team_efg_off,53.0,53.0,0.0,Basketball-Reference,https://www.basketball-reference.com/players/c/curryst01/on-off/2022
+2017-18,Kevin Durant,team_efg_on,58.6,58.7,0.1,Basketball-Reference,https://www.basketball-reference.com/players/d/duranke01/on-off/2018
+2017-18,Kevin Durant,team_efg_off,54.4,54.4,-0.0,Basketball-Reference,https://www.basketball-reference.com/players/d/duranke01/on-off/2018
+2016-17,Klay Thompson,team_efg_on,57.8,57.7,-0.1,Basketball-Reference,https://www.basketball-reference.com/teams/GSW/2017/on-off/
+2014-15,Klay Thompson,fg_pct,46.3,46.3,0.0,StatMuse,https://www.statmuse.com/nba/ask/klay-best-ortg-in-a-season
+2014-15,Klay Thompson,three_pct,43.9,43.9,-0.0,StatMuse,https://www.statmuse.com/nba/ask/klay-best-ortg-in-a-season
+2014-15,Stephen Curry,fg_pct,48.7,48.7,-0.0,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2014-15,Stephen Curry,three_pct,44.3,44.3,-0.0,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2015-16,Stephen Curry,fg_pct,50.4,50.4,-0.0,StatMuse,https://www.statmuse.com/nba/ask/steph-curry-career-plus-minus
+2015-16,Stephen Curry,three_pct,45.4,45.4,-0.0,StatMuse,https://www.statmuse.com/nba/ask/steph-curry-career-plus-minus
+2016-17,Stephen Curry,fg_pct,46.8,46.7,-0.1,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2016-17,Stephen Curry,three_pct,41.1,41.0,-0.1,StatMuse,https://www.statmuse.com/nba/ask/nba-leaders-in-plus-minus-each-year
+2016-17,Kevin Durant,fg_pct,53.7,53.7,0.0,StatMuse,https://www.statmuse.com/nba/ask/kevin-durant-on-off-ratings
+2016-17,Kevin Durant,three_pct,37.5,37.5,0.0,StatMuse,https://www.statmuse.com/nba/ask/kevin-durant-on-off-ratings

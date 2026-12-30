@@ -23,6 +23,7 @@ The live pages were not opened: Basketball-Reference blocks automated access, an
 | Basketball-Reference on/off pages | Curry in five seasons, Durant 2017-18, Thompson 2022 playoffs |
 | 82games | Thompson and Durant, 2017-18 |
 | StatMuse and Basketball-Reference game logs | Plus-minus, by season and by game |
+| Basketball-Reference on/off pages, StatMuse | Team eFG% on/off and season shooting lines (`published_shooting.csv`) |
 | Bleacher Report, The Ringer, a Medium post by vince-2k | NBA.com figures they quote for combinations and the 2019 playoffs |
 | [Wikipedia, list of Warriors seasons](https://en.wikipedia.org/wiki/List_of_Golden_State_Warriors_seasons) | Win-loss records |
 
